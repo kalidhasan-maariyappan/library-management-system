@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "studentId": "CSE2026001",
+    "name": "Arun Kumar",
+    "department": "Computer Science",
+    "year": "3rd Year",
+    "email": "arun@example.com",
+    "phone": "9876543210",
+    "createdAt": "2026-08-08"
+  },
+  {
+    "id": 2,
+    "studentId": "CSE2026002",
+    "name": "Priya Patel",
+    "department": "Computer Science",
+    "year": "2nd Year",
+    "email": "priya@example.com",
+    "phone": "9876543211",
+    "createdAt": "2026-08-07"
+  },
+  {
+    "id": 3,
+    "studentId": "ECE2026001",
+    "name": "Ravi Kumar",
+    "department": "Electronics",
+    "year": "4th Year",
+    "email": "ravi@example.com",
+    "phone": "9876543212",
+    "createdAt": "2026-08-06"
+  },
+  {
+    "id": 4,
+    "studentId": "MEC2026001",
+    "name": "Sneha Reddy",
+    "department": "Mechanical",
+    "year": "3rd Year",
+    "email": "sneha@example.com",
+    "phone": "9876543213",
+    "createdAt": "2026-08-05"
+  },
+  {
+    "id": 5,
+    "studentId": "CIV2026001",
+    "name": "Karthik Ram",
+    "department": "Civil Engineering",
+    "year": "2nd Year",
+    "email": "karthik@example.com",
+    "phone": "9876543214",
+    "createdAt": "2026-08-04"
+  },
+  {
+    "id": 6,
+    "studentId": "MAT2026001",
+    "name": "Divya Menon",
+    "department": "Mathematics",
+    "year": "1st Year",
+    "email": "divya@example.com",
+    "phone": "9876543215",
+    "createdAt": "2026-08-03"
+  },
+  {
+    "id": 7,
+    "studentId": "ELE2026001",
+    "name": "Anil Gupta",
+    "department": "Electronics",
+    "year": "4th Year",
+    "email": "anil@example.com",
+    "phone": "9876543216",
+    "createdAt": "2026-08-02"
+  },
+  {
+    "id": 8,
+    "studentId": "GEN2026001",
+    "name": "Meera Kulkarni",
+    "department": "General Sciences",
+    "year": "1st Year",
+    "email": "meera@example.com",
+    "phone": "9876543217",
+    "createdAt": "2026-08-01"
+  },
+  {
+    "id": 9,
+    "studentId": "MEC2026002",
+    "name": "Rohan Singh",
+    "department": "Mechanical",
+    "year": "2nd Year",
+    "email": "rohan@example.com",
+    "phone": "9876543218",
+    "createdAt": "2026-07-30"
+  },
+  {
+    "id": 10,
+    "studentId": "BBA2026001",
+    "name": "Sandhya Iyer",
+    "department": "General Sciences",
+    "year": "3rd Year",
+    "email": "sandhya@example.com",
+    "phone": "9876543219",
+    "createdAt": "2026-07-28"
+  }
+]

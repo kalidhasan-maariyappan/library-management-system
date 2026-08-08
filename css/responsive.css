@@ -1,0 +1,194 @@
+/* ============================================================
+   College Library Management System - responsive.css
+   Breakpoints: 1440, 1024, 768, 425, 375, 320
+   ============================================================ */
+
+/* ---------- Large tablet / small laptop (<= 1199px) ---------- */
+@media (max-width: 1199px) {
+  .stat-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Tablet (768 - 1024px): sidebar collapses ---------- */
+@media (max-width: 1024px) {
+  .sidebar {
+    transform: translateX(-100%);
+    width: 260px;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+  }
+
+  .sidebar-overlay {
+    display: block;
+  }
+
+  .sidebar-overlay.visible {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .main {
+    margin-left: 0;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Small tablet / large phone (<= 767px) ---------- */
+@media (max-width: 767px) {
+  .content {
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 10px 16px;
+  }
+
+  .topbar-title {
+    font-size: 0.95rem;
+  }
+
+  .user-chip-name {
+    display: none;
+  }
+
+  .page-header h2 {
+    font-size: 1.25rem;
+  }
+
+  .page-header-actions {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .stat-value {
+    font-size: 1.5rem;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toolbar .search-box {
+    flex: none;
+    min-width: 0;
+  }
+
+  .toolbar select,
+  .toolbar .btn {
+    max-width: none;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .actions-cell {
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+
+  .detail-list {
+    grid-template-columns: 1fr;
+  }
+
+  .issue-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-footer {
+    flex-direction: column;
+  }
+
+  .modal-footer .btn {
+    width: 100%;
+  }
+}
+
+/* ---------- Mobile (<= 575px) ---------- */
+@media (max-width: 575px) {
+  .stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-body {
+    padding: 16px;
+  }
+
+  .modal-header,
+  .modal-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .toast-container {
+    left: 12px;
+    right: 12px;
+    max-width: none;
+  }
+
+  .page-footer {
+    font-size: 0.75rem;
+  }
+}
+
+/* ---------- Small phones (320-425px) ---------- */
+@media (max-width: 425px) {
+  html {
+    font-size: 15px;
+  }
+
+  .content {
+    padding: 12px;
+  }
+
+  .stat-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 14px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .table-wrap {
+    margin: 0 -4px;
+  }
+
+  .btn {
+    padding: 9px 14px;
+  }
+}
+
+/* ---------- Accessibility: honor reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
